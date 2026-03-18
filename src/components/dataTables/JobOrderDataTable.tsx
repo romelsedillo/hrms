@@ -34,12 +34,12 @@ import {
 } from "@/components/ui/table";
 import { useRouter } from "next/navigation";
 
-import { employees } from "@/data/mock-data";
-import EmployeesOptions from "../dialogs/EmployeesOptions";
+import { jobOrder } from "@/data/mock-data";
+import JobOrderOptions from "../dialogs/JobOrderOptions";
 
-const data: Employees[] = employees;
+const data: JobOrder[] = jobOrder;
 
-export type Employees = {
+export type JobOrder = {
   id: string;
   employeeID: string;
   employeeName: string; // full name of the employer – new
@@ -50,7 +50,7 @@ export type Employees = {
   separationType?: string; // type of separation (e.g., Resigned, Terminated, Retired) – new
 };
 
-export const columns: ColumnDef<Employees>[] = [
+export const columns: ColumnDef<JobOrder>[] = [
   {
     id: "select",
     header: ({ table }) => (
@@ -257,9 +257,9 @@ export const columns: ColumnDef<Employees>[] = [
     id: "actions",
     enableHiding: false,
     cell: ({ row }) => {
-      const salary = row.original;
+      const employeeId = row.original;
 
-      return <EmployeesOptions employeeID={salary.employeeID} />;
+      return <JobOrderOptions employeeID={employeeId.employeeID} />;
     },
   },
 ];

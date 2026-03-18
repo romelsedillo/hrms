@@ -30,7 +30,9 @@ const EmployeesOptions = ({ employeeID }: { employeeID: string }) => {
             </DropdownMenuItem> */}
         <DropdownMenuSeparator />
         <DropdownMenuItem
-          onClick={() => router.push(`/admin/employees/${employeeID}`)}
+          onClick={() =>
+            router.push(`/admin/employees/job-order/${employeeID}`)
+          }
         >
           Full View
         </DropdownMenuItem>

@@ -19,7 +19,7 @@ export default function ElectedFullView() {
     <div className="px-6 bg-gray-100 min-h-screen">
       <div className="flex justify-between items-center mb-4">
         <h1 className="text-2xl font-bold">Employee Full Details</h1>
-        <Button onClick={() => router.push("/admin/employees")}>
+        <Button onClick={() => router.push("/admin/employees/elected")}>
           <IoMdArrowBack /> Back to Employees
         </Button>
       </div>
